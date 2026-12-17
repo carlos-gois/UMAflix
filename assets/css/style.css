@@ -3,9 +3,10 @@
   --cor-texto: #29241F;
   --cor-destaque: #7B2D26;
 }
+
 body {
   background-color: var(--cor-fundo);
-  color:var(--cor-texto);
+  color: var(--cor-texto);
   font-family: Arial;
   margin: 0;
   padding: 16px;
@@ -30,4 +31,79 @@ nav a {
   color: var(--cor-destaque);
   text-decoration: none;
   font-weight: bold;
+}
+
+#landing-page {
+  text-align: center;
+  padding: 20px;
+}
+
+.botao {
+  display: inline-block;
+  background-color: var(--cor-destaque);
+  color: white;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 16px;
+}
+
+.mosaico {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  container-type: inline-size;
+}
+
+.card {
+  width: 100%;
+  border: 2px solid var(--cor-destaque);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+.card p:last-child {
+  margin-top: auto;
+}
+
+header summary {
+  background-color: var(--cor-destaque);
+  color: white;
+  padding: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#configuracoes fieldset {
+  border: 1px solid var(--cor-destaque);
+  border-radius: 5px;
+  padding: 16px;
+}
+
+#configuracoes div {
+  padding: 8px;
+}
+
+#configuracoes input:checked+label {
+  color: var(--cor-destaque);
+  font-weight: bold;
+}
+
+@media (min-width: 768px) {
+  nav {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+@container (min-width: 416px) {
+  .card {
+    width: 200px;
+  }
 }
