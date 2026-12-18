@@ -1,10 +1,9 @@
-/* Variáveis de cores e espaçamento */
+/* Estrutura Base */
 
 :root {
   --cor-fundo: #F5EFE3;
   --cor-texto: #29241F;
   --cor-destaque: #7B2D26;
-  --cor-estrelas: #805100;
   --espaco: 16px;
 }
 
@@ -29,11 +28,11 @@ main {
 }
 
 img {
-  max-width: 100%;
-  height: auto;
+  display: block;
+  width: 100%;
 }
 
-:is(h1, h2, h3) {
+h1, h2, h3 {
   color: var(--cor-destaque);
 }
 
@@ -65,11 +64,6 @@ nav a {
 #landing-page {
   text-align: center;
   padding: 20px 0;
-}
-
-#landing-page img {
-  display: block;
-  width: 100%;
 }
 
 /* Botões de navegação */
@@ -104,36 +98,15 @@ a:hover {
   width: 100%;
   border: 2px solid var(--cor-destaque);
   padding: 10px;
-  display: flex;
-  flex-direction: column;
 }
 
 .card img {
-  width: 100%;
   aspect-ratio: 2 / 3;
   object-fit: cover;
 }
 
 .card > p {
   margin: 5px 0;
-  margin-top: auto;
-}
-
-.card details {
-  margin-top: 5px;
-}
-
-/* Avaliação dos conteúdos */
-
-.avaliacao {
-  margin-top: auto;
-}
-
-.estrelas::before {
-  content: attr(data-estrelas);
-  display: block;
-  color: var(--cor-estrelas);
-  font-size: 20px;
 }
 
 /* Configurações - CSS Nesting */
