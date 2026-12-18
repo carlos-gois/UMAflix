@@ -95,6 +95,7 @@ a:hover {
   flex-wrap: wrap;
   gap: var(--espaco);
   container-type: inline-size;
+  align-items: flex-start;
 }
 
 /* Cards */
@@ -113,9 +114,13 @@ a:hover {
   object-fit: cover;
 }
 
-.card h3 {
-  min-height: 3.6em;
-  line-height: 1.2;
+.card > p {
+  margin: 5px 0;
+  margin-top: auto;
+}
+
+.card details {
+  margin-top: 5px;
 }
 
 /* Avaliação dos conteúdos */
